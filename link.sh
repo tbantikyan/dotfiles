@@ -13,7 +13,6 @@ link_file() {
 }
 
 link_file ~/dotfiles/nvim ~/.config/nvim
-link_file ~/dotfiles/kitty ~/.config/kitty
 
 mkdir -p ~/.config/tmux
 link_file ~/dotfiles/tmux.conf ~/.config/tmux/tmux.conf
