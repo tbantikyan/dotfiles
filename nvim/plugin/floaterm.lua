@@ -34,6 +34,9 @@ vim.keymap.set("n", "<leader>tq", function()
 	vim.cmd("FloatermKill!")
 end, { desc = "Delete all floaterm buffers" })
 
+-- Convenience mapping for float terminal
+vim.keymap.set("n", "<BS>", custom_toggle("float"), { desc = "Toggle terminal float" })
+
 -- List all active floaterm buffers and open the selected one.
 local function select_terminal()
 	local bufnrs = vim.fn["floaterm#buflist#gather"]()
