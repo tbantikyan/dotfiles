@@ -17,4 +17,11 @@ link_file ~/dotfiles/nvim ~/.config/nvim
 mkdir -p ~/.config/tmux
 link_file ~/dotfiles/tmux.conf ~/.config/tmux/tmux.conf
 
-echo 'ZSH_CUSTOM="~/dotfiles/zsh-custom"' >> ~/.zshrc
+cat << 'EOF' > ~/.zshrc
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_CUSTOM="$HOME/dotfiles/zsh-custom"
+ZSH_THEME="tb"
+plugins=(git)
+
+source $ZSH/oh-my-zsh.sh
+EOF
